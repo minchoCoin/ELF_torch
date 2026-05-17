@@ -8,8 +8,7 @@ This repository contains a compact PyTorch port of the core ideas from
 - final-step token decoding through an unembedding head
 - ODE/SDE-style samplers with self-conditioning CFG inputs
 
-The official JAX/TPU code and paper sources are kept out of version control by
-`.gitignore`; the PyTorch implementation lives in `elf_torch`.
+the PyTorch implementation lives in `elf_torch`.
 Model code is under `elf_torch/module`, and dataclass configs are under
 `elf_torch/config`.
 
